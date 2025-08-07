@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>待办事项</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+  <script defer src="script.js"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+  <div class="bg-white p-6 rounded-xl shadow-xl w-full max-w-md">
+    <h1 class="text-2xl font-bold mb-4">📝 我的待办事项</h1>
+    <div class="flex mb-4">
+      <input id="todo-input" type="text" class="flex-1 p-2 border rounded-l" placeholder="输入新事项..." />
+      <button id="add-btn" class="bg-blue-500 text-white px-4 rounded-r">添加</button>
+    </div>
+    <ul id="todo-list" class="space-y-2"></ul>
+  </div>
+</body>
+</html>
